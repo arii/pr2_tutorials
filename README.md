@@ -1,3 +1,5 @@
+> **Historical repository.** Last updated May 2014. Kept for reference only and not maintained. Setup steps may no longer work.
+
 pr2_tutorials
 =============
 
